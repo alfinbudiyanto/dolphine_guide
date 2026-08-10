@@ -17,6 +17,15 @@ ls: cannot access '/etc/xdg/menus/': No such file or directory
 ```
 well, just install requirement packages
 `sudo dnf install redhat-menus plasma-workspace`
+once those packages are installed try to list to make sure
+`ls /etc/xdg/menus/`
+
+When it is printed like below, it was installed properly, then
+
+## 3. Rebuild the KDE service cache
+`kbuildsycoca6 --noincremental`
+
+<i>**Note**: `--noincremental` is **optional**, just to make sure it rebuild not just added</i>
 
 **if print something like this**
 ```╰─❯ ls -l /etc/xdg/menus/
