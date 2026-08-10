@@ -48,3 +48,6 @@ drwxr-xr-x. 1 root root    0 Jan 17  2026 settings-merged/
 <i>**Note**: `--noincremental` is **optional**, just to make sure it rebuild not just added</i>
 
 Congratulation, you are finished installation, dont need to do anything, just try your app.
+
+## Root Cause
+The error occurred because the `/etc/xdg/menus/` directory was missing entirely from your system. Without these core XDG menu XML definitions, `kbuildsycoca6` could not locate `applications.menu` to map and index your installed desktop applications.
